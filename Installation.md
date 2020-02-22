@@ -7,7 +7,7 @@ Update: As of 4/9/2018, OctoPrint v1.3.7 stable is out, so update today!
 2.  Make sure FFMpeg is installed.  [It can be found here.](https://ffmpeg.org/)  If you can currently generate timelapses with Octoprint, it is likely already installed.
 3.  Make sure your FFMpeg path is correct in the Octoprint 'Timelapse Recordings' settings.  Again, if the built-in timelapse plugin is working, FFMpeg is likely correctly configured.
 4.  Make sure your webcam is correctly configured within Octoprint.  Octolapse will try to discover your webcam settings when it is first installed, which will make setup easier.
-5.  It's a good idea to look at the [known issues](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues) before installing Octolapse, especially the [Prusa MK2/MK2S/MK3 firmware issue](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/11) since it affects the only printers I've tested.  It just might save you some trouble even if you aren't using Octolapse!
+5.  It's a good idea to look at the [known issues](https://github.com/FormerLurker/Octolapse/issues) before installing Octolapse, especially the [Prusa MK2/MK2S/MK3 firmware issue](https://github.com/FormerLurker/Octolapse/issues/11) since it affects the only printers I've tested.  It just might save you some trouble even if you aren't using Octolapse!
 
 ## Install via the plugin manager
 1.  Open and sign into Octoprint.

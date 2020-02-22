@@ -48,14 +48,14 @@ I STRONGLY recommend running a short test print with Octolapse DISABLED once you
 
 If that doesn't help, you can try restoring the default settings, especially if you had a previous version of Octolapse installed.  It's a good idea to start with the 'Layer Trigger' snapshot profile without making any modifications since this makes it easier to debug.
 
-If you continue to have problems, please fill out an issue [here.](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues)  I try to respond quickly.
+If you continue to have problems, please fill out an issue [here.](https://github.com/FormerLurker/Octolapse/issues)  I try to respond quickly.
 
 # Octolapse only takes a single image right at the start of my print
 This is usually caused by the printer's priming routine.  Some printers prime quite high from the bed (15mm is common), which can trick Octolapse into thinking that the first layer is at a height of 15mm.
 
 To fix this issue go into the Octolapse settings for your printer profile and set the 'priming height' option.  This height must be ABOVE the height of your first layer and AT OR BELOW the height at which your printer primes.  In version 0.3.1 all of the default printer profiles have the priming height set to 0.75mm by default (you may have to restore the default settings if you were using an earlier version to see these changes).
 
-If you continue to have problems, please fill out an issue [here.](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues)
+If you continue to have problems, please fill out an issue [here.](https://github.com/FormerLurker/Octolapse/issues)
 
 # I only see 'Welcome to Octolapse' when I go to the Octolapse tab, what gives?
 This image is a placeholder, and will be replaced with the most recent snapshot that Octolapse takes.  In other words, start a print with Octolapse enabled, and as soon as Octolapse takes a snapshot, this image will be updated.
@@ -97,7 +97,7 @@ Unfortunately at the moment I have only one webcam to test (a Logitech C920), an
 3. Test your settings via the 'Apply Now' button inside of the camera profiles.  You should (hopefully) see a change in your camera stream in 10-15 seconds.  I usually set contrast and brightness to 1 in order to test to make the change as obvious as possible (very dark image).
 4. If that doesn't work you can go into Settings->Octolapse->Debug, edit the current profile, enable 'Log Additional Information' and check the 'Log Camera Settings Changes' box.  This will create log entries in plugin_octolapse.log that might help to debug the problem.  You can download the log from Settings->Logs right from Octoprint!  Just be sure to disable 'Log Additional Info' when you are done since excess logging can cause performance problems.
 
-Please create an [issue here](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues) if you can help me get other cameras working!
+Please create an [issue here](https://github.com/FormerLurker/Octolapse/issues) if you can help me get other cameras working!
 
 # Cancelling/emergency stop is not working right with Octolapse
 First, try to cancel/emergency stop without Octolapse enabled to make sure it isn't some other issue.  There are a few known issues within OctoPrint involving cancel and disconnect, and I'm not 100% sure if any of these problems are related to that.  I am actively debugging this at the moment and apologize for any inconvenience.  Disconnecting and reconnecting the printer should fix the problem if it occurs for now, but look for an update soon, either for OctoPrint or Octolapse!
@@ -108,12 +108,12 @@ Octoprint may cache the old javascript and other things that will keep Octolapse
 Windows/Linux - Press "Ctrl + F5" or press "Ctrl + Shift + R"
 Mac - Press "Command + Shift + R"
 
-If that doesn't help, please submit an issue [here.](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues)
+If that doesn't help, please submit an issue [here.](https://github.com/FormerLurker/Octolapse/issues)
 
 # I can't enable custom image preferences
 
-This guide is not complete.  If you have this problem, please create a new issue [here](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new).
+This guide is not complete.  If you have this problem, please create a new issue [here](https://github.com/FormerLurker/Octolapse/issues/new).
 
 # I can enable custom image preferences, but my camera stream will not load
 
-This guide is not complete.  If you have this problem, please create a new issue [here](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new).
+This guide is not complete.  If you have this problem, please create a new issue [here](https://github.com/FormerLurker/Octolapse/issues/new).

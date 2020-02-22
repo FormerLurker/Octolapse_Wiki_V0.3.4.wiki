@@ -10,9 +10,11 @@ Watch a video version of this guild [here](https://youtu.be/J5SskYwP5JQ).
 
 First, install the newest version of OctoPrint (1.3.9 currently).  This is very important, so don't skip it!
 
-In order to access the new feature you need to install the latest pre-release version of Octolapse: v0.3.4rc1.dev3.  You can read more about this pre-release [here](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/releases).  Be sure to check out the previous releases since there have been several since the last stable release (currently v0.3.1).  You can install the latest pre-release via the plugin manager by using the following URL:
+In order to access the new feature you need to install Octolapse: v0.3.4.  You can read more about this pre-release [here](https://github.com/FormerLurker/Octolapse/releases/tag/v0.3.4).  You can install the pre-release via the plugin manager by using the following URL:
 
-`https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/archive/v0.3.4rc1.dev3.zip`
+`https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/archive/v0.3.4.zip`
+
+*NOTE:* Since V0.3.4 may not be the most recent version of Octolapse!  This is a legacy wiki, intended for use by people using V0.3.4.
 
 Simply go into the plugin manager, click 'Get More' and enter the above url into the box labeled '... from URL'.  Restart when prompted.  After the restart, make sure you clear your browser cache by pressing ctrl + F5.
 
@@ -206,7 +208,7 @@ Octolapse should now run as usual, but should acquire an image from your DSLR in
 ```
 /home/pi/.octoprint/data/Octolapse_Wiki_V0.3.4/snapshots/SOME_GUID_HERE/THE_CAMERA_GUID_HERE
 ```
-If you are having trouble at this point, you might consider opening an issue [here](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new).  Be sure to submit plugin_octolapse.log and your settings.json file, as is requested in the standard issue template.  Please note any deviations from the above instructions.
+If you are having trouble at this point, you might consider opening an issue [here](https://github.com/FormerLurker/Octolapse/issues/new).  Be sure to submit plugin_octolapse.log and your settings.json file, as is requested in the standard issue template.  Please note any deviations from the above instructions.
 
 ## Step 8 - Finishing up
 Now that you've completed your test print, check out the resulting timelapse (it might take a while to render).  You're probably noticing that the quality isn't quite as high as you'd expect.  Never fear, this can be corrected!

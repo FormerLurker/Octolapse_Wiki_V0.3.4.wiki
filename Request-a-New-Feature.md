@@ -27,5 +27,5 @@ That being said there are cases where using a different system is OK, but they a
 Some features take months or years to develop, even if they sound simple.  I've gotten requests for features that I've REALLY wanted to add, but decided not to for a multitude of reasons.  If your feature request is sitting on the back burner, it means I'm considering adding it at some point.  If I remove a feature request, it probably wasn't easy for me to do so.  These decisions are not easy, and not every feature request will be added.  Some will even be removed.  Besides, Octolapse is open-source, so it is always possible to add any feature imaginable as long as someone can implement it.
 
 ## Request the feature already
-Now you are ready to create your feature request!  [Try it out here](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new)!
+Now you are ready to create your feature request!  [Try it out here](https://github.com/FormerLurker/Octolapse/issues/new)!
 

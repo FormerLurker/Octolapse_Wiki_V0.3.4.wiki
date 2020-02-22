@@ -20,7 +20,7 @@ Finally, in the same page, copy out your start gcode and save it for later.
 ![Copy start gcode from cura](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/blob/new_settings/Extras/Wiki/assets/img/build_volume_cura_step_04.jpg)
 
 ### Step 2 - Determine your Octolapse build volume
-This step is a bit tricky.  For now I'll ask that you compile the information above and create an issue within my [github issues](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new) while I work on a video showing how to do this.  Please provide all of the following:
+This step is a bit tricky.  For now I'll ask that you compile the information above and create an issue within my [github issues](https://github.com/FormerLurker/Octolapse/issues/new) while I work on a video showing how to do this.  Please provide all of the following:
 * Mention that the settings were copied from Cura
 * Make of printer
 * Model of printer (be as precise as possible here)
@@ -55,7 +55,7 @@ Then, click the Scripts tab and copy out the `Starting Script`.  Save this for l
 Finally, in the same page, copy out your `Starting Script` and save it for later.
 
 ### Step 2 - Determine your Octolapse build volume
-This step is a bit tricky.  For now I'll ask that you compile the information above and create an issue within my [github issues](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new) while I work on a video showing how to do this.  Please provide all of the following:
+This step is a bit tricky.  For now I'll ask that you compile the information above and create an issue within my [github issues](https://github.com/FormerLurker/Octolapse/issues/new) while I work on a video showing how to do this.  Please provide all of the following:
 
 * Mention that the settings were copied from Simplify 3D
 * Make of printer
@@ -84,7 +84,7 @@ Then, click on the `Custom G-code` sub menu item and copy out the `Start G-code`
 ![Copy the Starting Script from the Scripts tab](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/blob/new_settings/Extras/Wiki/assets/img/build_volume_slic3rpe_step_02.jpg)
 
 ### Step 2 - Determine your Octolapse build volume
-This step is a bit tricky.  For now I'll ask that you compile the information above and create an issue within my [github issues](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new) while I work on a video showing how to do this.  Please provide all of the following:
+This step is a bit tricky.  For now I'll ask that you compile the information above and create an issue within my [github issues](https://github.com/FormerLurker/Octolapse/issues/new) while I work on a video showing how to do this.  Please provide all of the following:
 
 * Mention that the settings were copied from Slic3r, Slic3r PE, or PrusaSlicer
 * Make of printer

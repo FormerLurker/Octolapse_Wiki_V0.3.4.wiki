@@ -166,8 +166,8 @@ Octolapse should now run as usual, but should acquire an image from your DSLR in
 
 ## Troubleshooting
 
-I will improve this troubleshooting tutorial soon.  For now if you have problems, please [see this issue](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/315) and add your comments and questions there.
-Be sure to include any terminal output and your camera profile settings from [step 4](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/wiki/DSLR-Image-Capture-With-No-Download#step-4---configure-octolapse).  Please note any deviations from the above instructions or anything else you feel is relevant.  Before creating an issue please re-read the guide to make sure nothing obvious is wrong, look through [Octolapse Issues page](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues) and check the [gphoto2 website](http://gphoto.org/) and [issues on the gphoto2 github page](https://github.com/gphoto/gphoto2/issues).  It's possible that workarounds already exist!
+I will improve this troubleshooting tutorial soon.  For now if you have problems, please [see this issue](https://github.com/FormerLurker/Octolapse/issues/315) and add your comments and questions there.
+Be sure to include any terminal output and your camera profile settings from [step 4](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/wiki/DSLR-Image-Capture-With-No-Download#step-4---configure-octolapse).  Please note any deviations from the above instructions or anything else you feel is relevant.  Before creating an issue please re-read the guide to make sure nothing obvious is wrong, look through [Octolapse Issues page](https://github.com/FormerLurker/Octolapse/issues) and check the [gphoto2 website](http://gphoto.org/) and [issues on the gphoto2 github page](https://github.com/gphoto/gphoto2/issues).  It's possible that workarounds already exist!
 
 ## Windows Installation
 

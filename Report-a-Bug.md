@@ -37,4 +37,4 @@ Though I will eventually close long idle issues, I'd consider it a favor if you 
 
 ## You're ready to create an issue!
 
-Now, that you know the Octolapse issue basics, you are all ready to [create a new issue](https://github.com/FormerLurker/Octolapse_Wiki_V0.3.4/issues/new)!
+Now, that you know the Octolapse issue basics, you are all ready to [create a new issue](https://github.com/FormerLurker/Octolapse/issues/new)!
